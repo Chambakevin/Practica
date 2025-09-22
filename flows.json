@@ -207,20 +207,6 @@
         "disabled": false
     },
     {
-        "id": "be9cbbf28b0a71a1",
-        "type": "ui-group",
-        "name": "Group 1",
-        "page": "c0e3d4e2212d1f47",
-        "width": 6,
-        "height": 1,
-        "order": 1,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
         "id": "c0e3d4e2212d1f47",
         "type": "ui-page",
         "name": "Page Name",
@@ -264,6 +250,20 @@
         "width": 6,
         "height": 1,
         "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "be9cbbf28b0a71a1",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "c0e3d4e2212d1f47",
+        "width": 6,
+        "height": 1,
+        "order": 1,
         "showTitle": true,
         "className": "",
         "visible": "true",
@@ -905,6 +905,51 @@
                 "6b723fd671ef9739"
             ]
         ]
+    },
+    {
+        "id": "bb01c9bb41d13048",
+        "type": "inject",
+        "z": "d70c31652546af04",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 1520,
+        "wires": [
+            [
+                "4062c7f938331f3d"
+            ]
+        ]
+    },
+    {
+        "id": "4062c7f938331f3d",
+        "type": "debug",
+        "z": "d70c31652546af04",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 260,
+        "y": 1600,
+        "wires": []
     },
     {
         "id": "1ffedb023620c467",
